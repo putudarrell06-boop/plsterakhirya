@@ -1,0 +1,210 @@
+{
+  "populationByVillage": [
+    {
+      "desa": "Sangkaragung",
+      "L": 1780,
+      "P": 1841,
+      "total": 3621
+    },
+    {
+      "desa": "Budeng",
+      "L": 912,
+      "P": 925,
+      "total": 1837
+    },
+    {
+      "desa": "Air Kuning",
+      "L": 2619,
+      "P": 2665,
+      "total": 5284
+    },
+    {
+      "desa": "Yeh Kuning",
+      "L": 1640,
+      "P": 1709,
+      "total": 3349
+    },
+    {
+      "desa": "Perancak",
+      "L": 2187,
+      "P": 2161,
+      "total": 4348
+    }
+  ],
+  "totals": {
+    "KK": 6036,
+    "L": 9138,
+    "P": 9301,
+    "penduduk": 18439,
+    "luas_km2": 34.72
+  },
+  "ageGroups": [
+    {
+      "label": "Bayi <1 th",
+      "jumlah": 172
+    },
+    {
+      "label": "Anak 1-5 th",
+      "jumlah": 837
+    },
+    {
+      "label": "Usia Sekolah 6-12 th",
+      "jumlah": 1427
+    },
+    {
+      "label": "Remaja",
+      "jumlah": 3229
+    },
+    {
+      "label": "WUS",
+      "jumlah": 4931
+    },
+    {
+      "label": "PUS",
+      "jumlah": 4311
+    },
+    {
+      "label": "Bumil",
+      "jumlah": 250
+    },
+    {
+      "label": "Bufas",
+      "jumlah": 167
+    },
+    {
+      "label": "Lansia",
+      "jumlah": 3115
+    }
+  ],
+  "educationPct": [
+    {
+      "label": "Tidak Tamat SD",
+      "pct": 5.8
+    },
+    {
+      "label": "SD",
+      "pct": 36.6
+    },
+    {
+      "label": "SMP",
+      "pct": 25.2
+    },
+    {
+      "label": "SMA",
+      "pct": 29.2
+    },
+    {
+      "label": "Akademi",
+      "pct": 1.4
+    },
+    {
+      "label": "Perguruan Tinggi",
+      "pct": 1.8
+    }
+  ],
+  "economyPct": [
+    {
+      "label": "PNS/TNI/POLRI",
+      "pct": 3.5
+    },
+    {
+      "label": "Petani",
+      "pct": 20.28
+    },
+    {
+      "label": "Swasta",
+      "pct": 28.98
+    },
+    {
+      "label": "Pedagang/Buruh",
+      "pct": 8.47
+    },
+    {
+      "label": "Nelayan",
+      "pct": 22.39
+    },
+    {
+      "label": "Lainnya",
+      "pct": 16.38
+    }
+  ],
+  "akb": [
+    {
+      "tahun": 2022,
+      "akb": 21.36
+    },
+    {
+      "tahun": 2023,
+      "akb": 17.3
+    },
+    {
+      "tahun": 2024,
+      "akb": 11.5
+    }
+  ],
+  "dbd2024": [
+    {
+      "desa": "Yeh Kuning",
+      "kasus": 10
+    },
+    {
+      "desa": "Air Kuning",
+      "kasus": 10
+    },
+    {
+      "desa": "Perancak",
+      "kasus": 7
+    },
+    {
+      "desa": "Budeng",
+      "kasus": 6
+    },
+    {
+      "desa": "Sangkaragung",
+      "kasus": 6
+    }
+  ],
+  "diare2024": [
+    {
+      "desa": "Yeh Kuning",
+      "kasus": 105
+    },
+    {
+      "desa": "Air Kuning",
+      "kasus": 29
+    },
+    {
+      "desa": "Perancak",
+      "kasus": 35
+    },
+    {
+      "desa": "Budeng",
+      "kasus": 30
+    },
+    {
+      "desa": "Sangkaragung",
+      "kasus": 17
+    }
+  ],
+  "kontak": {
+    "telepon": "+62 812-3788-8674",
+    "instagram": "https://www.instagram.com/puskesmasjembrana/",
+    "alamat": "Yeh Kuning, Kecamatan Jembrana, Kabupaten Jembrana"
+  },
+  "motto": {
+    "teks": "Bekerja Profesional dengan CINTA",
+    "c": "Cepat dan Tepat dalam mengambil tindakan",
+    "i": "Ikhlas dan Ramah dalam melaksanakan tugas",
+    "n": "Norma dan etika selalu menjadi pedoman",
+    "t": "Terampil, terukur dan terarah",
+    "a": "Akuntabel dan bijaksana"
+  },
+  "visi": "Mewujudkan masyarakat sehat, mandiri dan berkeadilan.",
+  "misi": [
+    "Mewujudkan SDM yang profesional dan sejahtera.",
+    "Mewujudkan pelayanan kesehatan bermutu, merata, terjangkau dengan mengedepankan upaya promotif dan preventif.",
+    "Mewujudkan lingkungan Puskesmas yang bersih dan tertib.",
+    "Mewujudkan kemandirian Puskesmas dengan prinsip otonomi pengelolaan keuangan."
+  ],
+  "sejarah": "UPTD Puskesmas II Jembrana berlokasi di Desa Yeh Kuning. Pernah bernama Puskesmas Negara IV (1992–2002), menjadi Pustu Pembina Yeh Kuning (2003–2011), Pustu Yeh Kuning di bawah Puskesmas Dangin Tukadaya (2012–2013), dan sejak 1 Januari 2014 menjadi UPTD Puskesmas II Jembrana berdasarkan Perbup No.30 Tahun 2013."
+}

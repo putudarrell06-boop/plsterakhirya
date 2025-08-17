@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda - Puskesmas II Jembrana</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/img/logo.png" type="image/png">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Puskesmas II Jembrana</h1>
+    <nav>
+      <a href="index.html" class="active">Beranda</a>
+      <a href="wilayah.html">Gambaran Wilayah</a>
+      <a href="about.html">Profil Puskesmas</a>
+      <a href="statistik.html">Statistik</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="grid grid-3">
+      <div class="card">
+        <h3>Total Penduduk</h3>
+        <p style="font-size:24px;font-weight:bold">18.439 Jiwa</p>
+      </div>
+      <div class="card">
+        <h3>Jumlah Desa</h3>
+        <p style="font-size:24px;font-weight:bold">5 Desa</p>
+      </div>
+      <div class="card">
+        <h3>Laki-laki / Perempuan</h3>
+        <p style="font-size:18px">9.307 L / 9.132 P</p>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:16px">
+      <h2>Distribusi Penduduk per Desa</h2>
+      <div class="chart-container"><canvas id="chartPenduduk"></canvas></div>
+    </section>
+
+    <div class="grid grid-2" style="margin-top:16px">
+      <div class="card"><img src="assets/img/depan1.jpg" alt="Gedung Puskesmas" style="width:100%;border-radius:12px"></div>
+      <div class="card"><img src="assets/img/tenaga.jpg" alt="Tenaga Kesehatan" style="width:100%;border-radius:12px"></div>
+    </div>
+  </main>
+
+  <footer>
+    <p><img src="assets/img/logo.png" alt="Logo" style="height:32px;vertical-align:middle;margin-right:8px"> UPTD Puskesmas II Jembrana</p>
+    <p>&copy; 2024 • Yeh Kuning, Kecamatan Jembrana</p>
+  </footer>
+
+  <script>
+    window.onload = function () {
+      new Chart(document.getElementById('chartPenduduk'), {
+        type: 'bar',
+        data: {
+          labels: ['Sangkaragung', 'Budeng', 'Air Kuning', 'Yeh Kuning', 'Perancak'],
+          datasets: [{
+            label: 'Jumlah Penduduk',
+            data: [3621, 1837, 5284, 3349, 4348],
+            backgroundColor: ['#ff6f00','#d500f9','#00c853','#0091ea','#ff1744']
+          }]
+        },
+        options: { responsive: true, maintainAspectRatio: true, 
+          responsive: true,
+          plugins: {
+            legend: { display: false },
+            title: { display: true, text: 'Distribusi Penduduk Wilayah Kerja 2024' }
+          }
+        }
+      });
+    };
+  </script>
+  <script src="assets/js/auto-resize.js"></script>
+</body>
+</html>

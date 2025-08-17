@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Statistik Puskesmas</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="assets/img/logo.png" type="image/png">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Statistik Puskesmas II Jembrana</h1>
+    <nav>
+    <a href="index.html">Beranda</a>
+    <a href="wilayah.html">Gambaran Wilayah</a>
+    <a href="about.html">Profil Puskesmas</a>
+    <a href="statistik.html">Statistik</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+  </header>
+
+  <main>
+    <h2>Distribusi Penduduk per Desa</h2>
+    <div class="chart-container"><canvas id="chartPenduduk"></canvas></div>
+
+    <h2>Komposisi Umur</h2>
+    <div class="chart-container"><canvas id="chartUmur"></canvas></div>
+
+    <h2>Tingkat Pendidikan</h2>
+    <div class="chart-container"><canvas id="chartPendidikan"></canvas></div>
+
+    <h2>Pekerjaan Penduduk</h2>
+    <div class="chart-container"><canvas id="chartPekerjaan"></canvas></div>
+
+    <h2>Angka Kematian Bayi (2022–2024)</h2>
+    <div class="chart-container"><canvas id="chartAKB"></canvas></div>
+
+    <h2>Kasus DBD per Desa</h2>
+    <div class="chart-container"><canvas id="chartDBD"></canvas></div>
+
+    <h2>Kasus Diare per Desa</h2>
+    <div class="chart-container"><canvas id="chartDiare"></canvas></div>
+
+    <h2>Indikator & Target 2024</h2>
+    <div class="chart-container"><canvas id="chartRadar"></canvas></div>
+  </main>
+
+  <footer>
+  <p><img src="assets/img/logo.png" alt="Logo" style="height:32px;vertical-align:middle;margin-right:8px"> UPTD Puskesmas II Jembrana</p>
+  <p>&copy; 2024 • Yeh Kuning, Kecamatan Jembrana</p>
+</footer>
+
+  <script src="assets/js/statistik.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/auto-resize.js"></script>
+</body>
+</html>

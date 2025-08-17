@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gambaran Wilayah</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/img/logo.png" type="image/png">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Gambaran Wilayah Kerja</h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="wilayah.html" class="active">Gambaran Wilayah</a>
+      <a href="about.html">Profil Puskesmas</a>
+      <a href="statistik.html">Statistik</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Data Penduduk per Desa (2024)</h2>
+      <table class="table">
+        <thead>
+          <tr><th>No</th><th>Desa/Kelurahan</th><th>L</th><th>P</th><th>Total</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Sangkaragung</td><td>1864</td><td>1757</td><td>3621</td></tr>
+          <tr><td>2</td><td>Budeng</td><td>940</td><td>897</td><td>1837</td></tr>
+          <tr><td>3</td><td>Air Kuning</td><td>2660</td><td>2624</td><td>5284</td></tr>
+          <tr><td>4</td><td>Yeh Kuning</td><td>1687</td><td>1662</td><td>3349</td></tr>
+          <tr><td>5</td><td>Perancak</td><td>2156</td><td>2192</td><td>4348</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th colspan="2">Total</th><th>9307</th><th>9132</th><th>18439</th></tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:16px">
+      <div class="card">
+        <h3>Pendidikan Penduduk</h3>
+        <div class="chart-container"><canvas id="chartPendidikan"></canvas></div>
+      </div>
+      <div class="card">
+        <h3>Mata Pencaharian</h3>
+        <div class="chart-container"><canvas id="chartPekerjaan"></canvas></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px">
+      <img src="assets/img/depan2.jpg" alt="Gedung Puskesmas" style="width:100%;border-radius:12px">
+    </div>
+  </main>
+
+  <footer>
+    <p><img src="assets/img/logo.png" alt="Logo" style="height:32px;vertical-align:middle;margin-right:8px"> UPTD Puskesmas II Jembrana</p>
+    <p>&copy; 2024 • Yeh Kuning, Kecamatan Jembrana</p>
+  </footer>
+
+  <script>
+    window.onload = function () {
+      // Pendidikan
+      new Chart(document.getElementById('chartPendidikan'), {
+        type: 'bar',
+        data: {
+          labels: ['Tidak sekolah','SD','SMP','SMA','Diploma','Sarjana'],
+          datasets: [{
+            label: 'Jumlah',
+            data: [381, 4817, 3220, 3029, 1029, 690],
+            backgroundColor: ['#f44336','#ff9800','#4caf50','#2196f3','#9c27b0','#ffc107']
+          }]
+        }
+      });
+
+      // Pekerjaan
+      new Chart(document.getElementById('chartPekerjaan'), {
+        type: 'bar',
+        data: {
+          labels: ['Petani','Buruh','Nelayan','Wirausaha','PNS','Lainnya'],
+          datasets: [{
+            label: 'Jumlah',
+            data: [2910, 2817, 1910, 1209, 890, 1270],
+            backgroundColor: ['#00c853','#0091ea','#ff1744','#ff6f00','#aa00ff','#ffd600']
+          }]
+        },
+        options: { responsive: true, maintainAspectRatio: true,  indexAxis: 'y' }
+      });
+    };
+  </script>
+  <script src="assets/js/auto-resize.js"></script>
+</body>
+</html>
